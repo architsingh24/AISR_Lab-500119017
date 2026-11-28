@@ -1,0 +1,16 @@
+swarm    cruise-0.2      rep 1: path   2.73 m  worst stuck   0.3%  coverage   55%
+swarm    cruise-0.2      rep 2: path   2.73 m  worst stuck   0.3%  coverage   55%
+swarm    cruise-0.2      rep 3: path   2.73 m  worst stuck   0.3%  coverage   55%
+swarm    cruise-0.4      rep 1: path   5.34 m  worst stuck   0.8%  coverage   74%
+swarm    cruise-0.4      rep 2: path   5.34 m  worst stuck   0.8%  coverage   74%
+swarm    cruise-0.4      rep 3: path   5.34 m  worst stuck   0.8%  coverage   74%
+swarm    cruise-0.6      rep 1: path   5.32 m  worst stuck  71.4%  coverage   74%
+swarm    cruise-0.6      rep 2: path   5.32 m  worst stuck  71.4%  coverage   74%
+swarm    cruise-0.6      rep 3: path   5.32 m  worst stuck  71.4%  coverage   74%
+swarm    cruise-0.8      rep 1: path   8.41 m  worst stuck  68.7%  coverage   79%
+swarm    cruise-0.8      rep 2: path   8.41 m  worst stuck  68.7%  coverage   79%
+swarm    cruise-0.8      rep 3: path   8.41 m  worst stuck  68.7%  coverage   79%
+swarm    cruise-1.0      rep 1: path  11.44 m  worst stuck   6.7%  coverage   88%
+swarm    cruise-1.0      rep 2: path  11.44 m  worst stuck   6.7%  coverage   88%
+swarm    cruise-1.0      rep 3: path  11.44 m  worst stuck   6.7%  coverage   88%
+wrote /Users/vanshbhatia/sem-7/robo_lab/EXP_7_webots/analysis/sweep/ex1_cruise.csv
